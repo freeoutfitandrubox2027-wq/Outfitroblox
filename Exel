@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roblox Outfit Vault 2027 — Top Avatar Combos & Item IDs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0b0e14;
+      --card-bg: #151a24;
+      --card-border: #252d3d;
+      --primary: #00e5ff;
+      --secondary: #8b5cf6;
+      --accent-green: #10b981;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Outfit', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      background-image: 
+        radial-gradient(circle at 15% 10%, rgba(139, 92, 246, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 85% 90%, rgba(0, 229, 255, 0.12) 0%, transparent 40%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px 16px 40px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+    }
+
+    /* Live Status Bar */
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: #34d399;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background-color: #10b981;
+      border-radius: 50%;
+      box-shadow: 0 0 8px #10b981;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.95); opacity: 0.8; }
+      50% { transform: scale(1.2); opacity: 1; }
+      100% { transform: scale(0.95); opacity: 0.8; }
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #ffffff, var(--primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    /* Cards Grid */
+    .outfits-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .outfit-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 18px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .outfit-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .avatar-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.25), rgba(0, 229, 255, 0.2));
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .card-info {
+      flex: 1;
+    }
+
+    .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: rgba(0, 229, 255, 0.15);
+      color: var(--primary);
+    }
+
+    .tag.hot {
+      background: rgba(244, 63, 94, 0.18);
+      color: #fb7185;
+    }
+
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .code-preview {
+      background: #0d1117;
+      border: 1px dashed #334155;
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 0.85rem;
+    }
+
+    .blurred-code {
+      font-family: monospace;
+      color: var(--primary);
+      letter-spacing: 1px;
+      filter: blur(3px);
+      user-select: none;
+    }
+
+    .locked-label {
+      font-size: 0.75rem;
+      color: #fbbf24;
+      font-weight: 600;
+    }
+
+    .unlock-btn {
+      width: 100%;
+      padding: 13px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(90deg, var(--secondary), #3b82f6);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 4px 15px rgba(139, 92, 246, 0.35);
+      transition: opacity 0.2s, transform 0.15s;
+    }
+
+    .unlock-btn:hover {
+      opacity: 0.92;
+      transform: scale(0.99);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 0.75rem;
+      color: #64748b;
+      line-height: 1.5;
+    }
+
+    /* Verification Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 15, 0.85);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 999;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--card-bg);
+      border: 1px solid var(--primary);
+      border-radius: 20px;
+      padding: 24px 20px;
+      max-width: 380px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 0 30px rgba(0, 229, 255, 0.2);
+      animation: popIn 0.22s ease-out;
+    }
+
+    @keyframes popIn {
+      from { transform: scale(0.92); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .modal-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .modal-text {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    .modal-cta {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(90deg, #10b981, #059669);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 12px;
+      font-size: 1rem;
+      margin-bottom: 10px;
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
+    }
+
+    .modal-close {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      cursor: pointer;
+      padding: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="live-badge">
+        <span class="pulse-dot"></span>
+        <span><strong id="online-count">418</strong> Players Claiming Codes Live</span>
+      </div>
+      <h1>Roblox Outfit Vault</h1>
+      <p class="subtitle">Select your favorite avatar style below to unlock the full item list & catalog IDs.</p>
+    </header>
+
+    <main class="outfits-list">
+      <!-- Outfit 1 -->
+      <div class="outfit-card">
+        <div class="card-top">
+          <div class="avatar-icon">🔥</div>
+          <div class="card-info">
+            <div class="tag-row">
+              <span class="tag hot">Most Popular</span>
+              <span class="tag">6 Items</span>
+            </div>
+            <div class="card-title">Y2K Streetwear Combo</div>
+            <div class="card-desc">Baggy cargo, vintage hair, shades & chain</div>
+          </div>
+        </div>
+        <div class="code-preview">
+          <span class="blurred-code">ID: 84920194-Y2K</span>
+          <span class="locked-label">🔒 Locked</span>
+        </div>
+        <button class="unlock-btn" onclick="openLocker('Y2K Streetwear Combo')">
+          Unlock Full Outfit & Codes
+        </button>
+      </div>
+
+      <!-- Outfit 2 -->
+      <div class="outfit-card">
+        <div class="card-top">
+          <div class="avatar-icon">⚡</div>
+          <div class="card-info">
+            <div class="tag-row">
+              <span class="tag">Trending</span>
+              <span class="tag">5 Items</span>
+            </div>
+            <div class="card-title">Cyber Neon Anime Pack</div>
+            <div class="card-desc">Glowing katana, techwear hoodie & aura</div>
+          </div>
+        </div>
+        <div class="code-preview">
+          <span class="blurred-code">ID: 73104922-CYB</span>
+          <span class="locked-label">🔒 Locked</span>
+        </div>
+        <button class="unlock-btn" onclick="openLocker('Cyber Neon Anime Pack')">
+          Unlock Full Outfit & Codes
+        </button>
+      </div>
+
+      <!-- Outfit 3 -->
+      <div class="outfit-card">
+        <div class="card-top">
+          <div class="avatar-icon">💎</div>
+          <div class="card-info">
+            <div class="tag-row">
+              <span class="tag">Clean Aesthetic</span>
+              <span class="tag">4 Items</span>
+            </div>
+            <div class="card-title">Minimalist Clean Fit</div>
+            <div class="card-desc">Crisp white/black aesthetic + rare hair combo</div>
+          </div>
+        </div>
+        <div class="code-preview">
+          <span class="blurred-code">ID: 55910283-CLN</span>
+          <span class="locked-label">🔒 Locked</span>
+        </div>
+        <button class="unlock-btn" onclick="openLocker('Minimalist Clean Fit')">
+          Unlock Full Outfit & Codes
+        </button>
+      </div>
+
+      <!-- Outfit 4 -->
+      <div class="outfit-card">
+        <div class="card-top">
+          <div class="avatar-icon">🦇</div>
+          <div class="card-info">
+            <div class="tag-row">
+              <span class="tag hot">Viral</span>
+              <span class="tag">7 Items</span>
+            </div>
+            <div class="card-title">Dark Grunge / Goth Bundle</div>
+            <div class="card-desc">Layered dark accessories, wings & face combo</div>
+          </div>
+        </div>
+        <div class="code-preview">
+          <span class="blurred-code">ID: 99201844-GTH</span>
+          <span class="locked-label">🔒 Locked</span>
+        </div>
+        <button class="unlock-btn" onclick="openLocker('Dark Grunge / Goth Bundle')">
+          Unlock Full Outfit & Codes
+        </button>
+      </div>
+    </main>
+
+    <footer>
+      <p>Roblox Outfit Vault is a fan-made catalog directory and is not affiliated with Roblox Corporation.</p>
+    </footer>
+  </div>
+
+  <!-- Locker Modal -->
+  <div class="modal-overlay" id="lockerModal">
+    <div class="modal-box">
+      <div class="modal-title" id="modalOutfitName">Unlock Outfit Codes</div>
+      <p class="modal-text">
+        Complete one quick verification step below to instantly reveal all catalog item IDs and direct links for this bundle.
+      </p>
+      <a href="https://trkoffer.net/cl/i/xp25ej" class="modal-cta">
+        Verify & Unlock Codes Now →
+      </a>
+      <button class="modal-close" onclick="closeLocker()">Cancel</button>
+    </div>
+  </div>
+
+  <script>
+    // Dynamic live counter
+    const countEl = document.getElementById('online-count');
+    setInterval(() => {
+      const current = parseInt(countEl.textContent, 10);
+      const change = Math.floor(Math.random() * 7) - 3;
+      countEl.textContent = Math.max(350, current + change);
+    }, 3500);
+
+    // Modal controls
+    const modal = document.getElementById('lockerModal');
+    const modalTitle = document.getElementById('modalOutfitName');
+
+    function openLocker(outfitName) {
+      modalTitle.textContent = 'Unlock: ' + outfitName;
+      modal.classList.add('active');
+    }
+
+    function closeLocker() {
+      modal.classList.remove('active');
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeLocker();
+    });
+  </script>
+</body>
+</html>
