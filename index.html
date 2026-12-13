@@ -1,456 +1,350 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Roblox Outfit Vault 2027 — Top Avatar Combos & Item IDs</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg-dark: #0b0e14;
-      --card-bg: #151a24;
-      --card-border: #252d3d;
-      --primary: #00e5ff;
-      --secondary: #8b5cf6;
-      --accent-green: #10b981;
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Secret Vault 2027 | Exclusive Outfits & Rare Fruits</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #090b10;
+            --card-bg: #131722;
+            --card-border: #232a3d;
+            --primary: #00e676;
+            --primary-glow: rgba(0, 230, 118, 0.35);
+            --accent: #00b0ff;
+            --gold: #ffd740;
+            --danger: #ff3d57;
+            --text-main: #ffffff;
+            --text-muted: #8e98b2;
+        }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Outfit', sans-serif;
-    }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
 
-    body {
-      background-color: var(--bg-dark);
-      background-image: 
-        radial-gradient(circle at 15% 10%, rgba(139, 92, 246, 0.15) 0%, transparent 40%),
-        radial-gradient(circle at 85% 90%, rgba(0, 229, 255, 0.12) 0%, transparent 40%);
-      color: var(--text-main);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 20px 16px 40px;
-    }
+        body {
+            background-color: var(--bg-dark);
+            background-image: 
+                radial-gradient(circle at 15% 15%, rgba(0, 230, 118, 0.09) 0%, transparent 45%),
+                radial-gradient(circle at 85% 85%, rgba(0, 176, 255, 0.09) 0%, transparent 45%);
+            color: var(--text-main);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 15px;
+        }
 
-    .container {
-      width: 100%;
-      max-width: 480px;
-    }
+        /* Top Live Status Bar */
+        .top-bar {
+            width: 100%;
+            max-width: 900px;
+            background: rgba(19, 23, 34, 0.92);
+            border: 1px solid var(--card-border);
+            border-radius: 50px;
+            padding: 9px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            font-size: 13px;
+            backdrop-filter: blur(10px);
+        }
 
-    /* Live Status Bar */
-    .live-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(16, 185, 129, 0.3);
-      color: #34d399;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
+        .status-dot {
+            height: 9px;
+            width: 9px;
+            background-color: var(--primary);
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 6px;
+            box-shadow: 0 0 8px var(--primary);
+            animation: pulse 1.5s infinite;
+        }
 
-    .pulse-dot {
-      width: 8px;
-      height: 8px;
-      background-color: #10b981;
-      border-radius: 50%;
-      box-shadow: 0 0 8px #10b981;
-      animation: pulse 1.5s infinite;
-    }
+        @keyframes pulse {
+            0% { transform: scale(0.95); opacity: 0.7; }
+            50% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(0.95); opacity: 0.7; }
+        }
 
-    @keyframes pulse {
-      0% { transform: scale(0.95); opacity: 0.8; }
-      50% { transform: scale(1.2); opacity: 1; }
-      100% { transform: scale(0.95); opacity: 0.8; }
-    }
+        .timer-box {
+            color: var(--gold);
+            font-weight: 700;
+        }
 
-    header {
-      text-align: center;
-      margin-bottom: 26px;
-    }
+        /* Hero Header */
+        .hero {
+            text-align: center;
+            max-width: 650px;
+            margin-bottom: 25px;
+        }
 
-    h1 {
-      font-size: 1.85rem;
-      font-weight: 800;
-      line-height: 1.2;
-      margin-bottom: 10px;
-      background: linear-gradient(90deg, #ffffff, var(--primary));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
+        .hero h1 {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 32px;
+            background: linear-gradient(90deg, #ffffff, #00e676);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
 
-    .subtitle {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      line-height: 1.5;
-    }
+        .hero p {
+            color: var(--text-muted);
+            font-size: 14px;
+            line-height: 1.5;
+        }
 
-    /* Cards Grid */
-    .outfits-list {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
+        /* Category Tabs */
+        .tabs {
+            display: flex;
+            background: var(--card-bg);
+            padding: 6px;
+            border-radius: 14px;
+            border: 1px solid var(--card-border);
+            margin-bottom: 25px;
+            gap: 8px;
+        }
 
-    .outfit-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 18px;
-      padding: 18px;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-      position: relative;
-      overflow: hidden;
-    }
+        .tab-btn {
+            background: transparent;
+            color: var(--text-muted);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
 
-    .outfit-card:hover {
-      transform: translateY(-2px);
-      border-color: var(--primary);
-    }
+        .tab-btn.active {
+            background: linear-gradient(135deg, var(--primary), #00c853);
+            color: #090b10;
+            box-shadow: 0 4px 15px var(--primary-glow);
+        }
 
-    .card-top {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 14px;
-    }
+        /* Rewards Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 900px;
+        }
 
-    .avatar-icon {
-      width: 58px;
-      height: 58px;
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.8rem;
-      flex-shrink: 0;
-      background: linear-gradient(135deg, rgba(139, 92, 246, 0.25), rgba(0, 229, 255, 0.2));
-      border: 1px solid rgba(255, 255, 255, 0.1);
-    }
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 18px;
+            padding: 22px;
+            text-align: center;
+            position: relative;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
 
-    .card-info {
-      flex: 1;
-    }
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+        }
 
-    .tag-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 4px;
-    }
+        .badge {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            background: var(--danger);
+            color: #fff;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
 
-    .tag {
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      padding: 2px 8px;
-      border-radius: 6px;
-      background: rgba(0, 229, 255, 0.15);
-      color: var(--primary);
-    }
+        .badge.mythical {
+            background: linear-gradient(90deg, #ff3d00, #ff9100);
+        }
 
-    .tag.hot {
-      background: rgba(244, 63, 94, 0.18);
-      color: #fb7185;
-    }
+        .badge.limited {
+            background: linear-gradient(90deg, #7c4dff, #00b0ff);
+        }
 
-    .card-title {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: #fff;
-    }
+        .svg-container {
+            width: 95px;
+            height: 95px;
+            margin: 10px auto 15px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            box-shadow: inset 0 0 20px rgba(0, 230, 118, 0.05);
+        }
 
-    .card-desc {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
+        .card h3 {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 20px;
+            margin-bottom: 4px;
+        }
 
-    .code-preview {
-      background: #0d1117;
-      border: 1px dashed #334155;
-      border-radius: 10px;
-      padding: 10px 12px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
-      font-size: 0.85rem;
-    }
+        .card .sub {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+        }
 
-    .blurred-code {
-      font-family: monospace;
-      color: var(--primary);
-      letter-spacing: 1px;
-      filter: blur(3px);
-      user-select: none;
-    }
+        .code-box {
+            background: #090b10;
+            border: 1px dashed #37415c;
+            padding: 10px;
+            border-radius: 10px;
+            font-family: monospace;
+            font-size: 15px;
+            color: var(--gold);
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            user-select: none;
+        }
 
-    .locked-label {
-      font-size: 0.75rem;
-      color: #fbbf24;
-      font-weight: 600;
-    }
+        .unlock-btn {
+            width: 100%;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            color: #090b10;
+            border: none;
+            padding: 13px;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 4px 15px rgba(0, 230, 118, 0.25);
+        }
 
-    .unlock-btn {
-      width: 100%;
-      padding: 13px;
-      border: none;
-      border-radius: 12px;
-      background: linear-gradient(90deg, var(--secondary), #3b82f6);
-      color: #fff;
-      font-size: 0.95rem;
-      font-weight: 700;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      box-shadow: 0 4px 15px rgba(139, 92, 246, 0.35);
-      transition: opacity 0.2s, transform 0.15s;
-    }
+        .unlock-btn:hover {
+            filter: brightness(1.1);
+            transform: scale(1.02);
+        }
 
-    .unlock-btn:hover {
-      opacity: 0.92;
-      transform: scale(0.99);
-    }
+        /* Live Activity Feed */
+        .live-feed {
+            width: 100%;
+            max-width: 900px;
+            margin-top: 30px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 14px;
+            padding: 12px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 13px;
+        }
 
-    /* Footer */
-    footer {
-      margin-top: 32px;
-      text-align: center;
-      font-size: 0.75rem;
-      color: #64748b;
-      line-height: 1.5;
-    }
+        .feed-user {
+            color: var(--primary);
+            font-weight: 600;
+        }
 
-    /* Verification Modal */
-    .modal-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(5, 8, 15, 0.85);
-      backdrop-filter: blur(6px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      z-index: 999;
-    }
+        /* Username Verification Modal */
+        .modal-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(6px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            padding: 20px;
+        }
 
-    .modal-overlay.active {
-      display: flex;
-    }
+        .modal-box {
+            background: var(--card-bg);
+            border: 1px solid var(--primary);
+            border-radius: 20px;
+            padding: 28px;
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 0 35px rgba(0, 230, 118, 0.25);
+        }
 
-    .modal-box {
-      background: var(--card-bg);
-      border: 1px solid var(--primary);
-      border-radius: 20px;
-      padding: 24px 20px;
-      max-width: 380px;
-      width: 100%;
-      text-align: center;
-      box-shadow: 0 0 30px rgba(0, 229, 255, 0.2);
-      animation: popIn 0.22s ease-out;
-    }
+        .modal-box h2 {
+            font-family: 'Fredoka', sans-serif;
+            margin-bottom: 8px;
+            color: var(--primary);
+        }
 
-    @keyframes popIn {
-      from { transform: scale(0.92); opacity: 0; }
-      to { transform: scale(1); opacity: 1; }
-    }
+        .modal-box p {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 18px;
+        }
 
-    .modal-title {
-      font-size: 1.25rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
+        .username-input {
+            width: 100%;
+            padding: 13px 15px;
+            border-radius: 10px;
+            border: 1px solid #37415c;
+            background: #090b10;
+            color: #fff;
+            font-size: 15px;
+            margin-bottom: 15px;
+            outline: none;
+            text-align: center;
+        }
 
-    .modal-text {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-bottom: 20px;
-      line-height: 1.5;
-    }
+        .username-input:focus {
+            border-color: var(--primary);
+        }
 
-    .modal-cta {
-      display: block;
-      width: 100%;
-      padding: 14px;
-      background: linear-gradient(90deg, #10b981, #059669);
-      color: #fff;
-      text-decoration: none;
-      font-weight: 700;
-      border-radius: 12px;
-      font-size: 1rem;
-      margin-bottom: 10px;
-      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
-    }
+        .loader-text {
+            display: none;
+            color: var(--gold);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
 
-    .modal-close {
-      background: transparent;
-      border: none;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      cursor: pointer;
-      padding: 6px;
-    }
-  </style>
+        .hidden { display: none; }
+
+        .footer {
+            margin-top: auto;
+            padding-top: 25px;
+            font-size: 11px;
+            color: #55607d;
+            text-align: center;
+        }
+    </style>
+
+    <!-- OGAds Content Locker Script -->
+    <script type="text/javascript" id="ogjs" src="https://apptrck.org"></script>
 </head>
 <body>
 
-  <div class="container">
-    <header>
-      <div class="live-badge">
-        <span class="pulse-dot"></span>
-        <span><strong id="online-count">418</strong> Players Claiming Codes Live</span>
-      </div>
-      <h1>Roblox Outfit Vault</h1>
-      <p class="subtitle">Select your favorite avatar style below to unlock the full item list & catalog IDs.</p>
-    </header>
-
-    <main class="outfits-list">
-      <!-- Outfit 1 -->
-      <div class="outfit-card">
-        <div class="card-top">
-          <div class="avatar-icon">🔥</div>
-          <div class="card-info">
-            <div class="tag-row">
-              <span class="tag hot">Most Popular</span>
-              <span class="tag">6 Items</span>
-            </div>
-            <div class="card-title">Y2K Streetwear Combo</div>
-            <div class="card-desc">Baggy cargo, vintage hair, shades & chain</div>
-          </div>
-        </div>
-        <div class="code-preview">
-          <span class="blurred-code">ID: 84920194-Y2K</span>
-          <span class="locked-label">🔒 Locked</span>
-        </div>
-        <button class="unlock-btn" onclick="openLocker('Y2K Streetwear Combo')">
-          Unlock Full Outfit & Codes
-        </button>
-      </div>
-
-      <!-- Outfit 2 -->
-      <div class="outfit-card">
-        <div class="card-top">
-          <div class="avatar-icon">⚡</div>
-          <div class="card-info">
-            <div class="tag-row">
-              <span class="tag">Trending</span>
-              <span class="tag">5 Items</span>
-            </div>
-            <div class="card-title">Cyber Neon Anime Pack</div>
-            <div class="card-desc">Glowing katana, techwear hoodie & aura</div>
-          </div>
-        </div>
-        <div class="code-preview">
-          <span class="blurred-code">ID: 73104922-CYB</span>
-          <span class="locked-label">🔒 Locked</span>
-        </div>
-        <button class="unlock-btn" onclick="openLocker('Cyber Neon Anime Pack')">
-          Unlock Full Outfit & Codes
-        </button>
-      </div>
-
-      <!-- Outfit 3 -->
-      <div class="outfit-card">
-        <div class="card-top">
-          <div class="avatar-icon">💎</div>
-          <div class="card-info">
-            <div class="tag-row">
-              <span class="tag">Clean Aesthetic</span>
-              <span class="tag">4 Items</span>
-            </div>
-            <div class="card-title">Minimalist Clean Fit</div>
-            <div class="card-desc">Crisp white/black aesthetic + rare hair combo</div>
-          </div>
-        </div>
-        <div class="code-preview">
-          <span class="blurred-code">ID: 55910283-CLN</span>
-          <span class="locked-label">🔒 Locked</span>
-        </div>
-        <button class="unlock-btn" onclick="openLocker('Minimalist Clean Fit')">
-          Unlock Full Outfit & Codes
-        </button>
-      </div>
-
-      <!-- Outfit 4 -->
-      <div class="outfit-card">
-        <div class="card-top">
-          <div class="avatar-icon">🦇</div>
-          <div class="card-info">
-            <div class="tag-row">
-              <span class="tag hot">Viral</span>
-              <span class="tag">7 Items</span>
-            </div>
-            <div class="card-title">Dark Grunge / Goth Bundle</div>
-            <div class="card-desc">Layered dark accessories, wings & face combo</div>
-          </div>
-        </div>
-        <div class="code-preview">
-          <span class="blurred-code">ID: 99201844-GTH</span>
-          <span class="locked-label">🔒 Locked</span>
-        </div>
-        <button class="unlock-btn" onclick="openLocker('Dark Grunge / Goth Bundle')">
-          Unlock Full Outfit & Codes
-        </button>
-      </div>
-    </main>
-
-    <footer>
-      <p>Roblox Outfit Vault is a fan-made catalog directory and is not affiliated with Roblox Corporation.</p>
-    </footer>
-  </div>
-
-  <!-- Locker Modal -->
-  <div class="modal-overlay" id="lockerModal">
-    <div class="modal-box">
-      <div class="modal-title" id="modalOutfitName">Unlock Outfit Codes</div>
-      <p class="modal-text">
-        Complete one quick verification step below to instantly reveal all catalog item IDs and direct links for this bundle.
-      </p>
-      <a href="https://trkoffer.net/cl/i/xp25ej" class="modal-cta">
-        Verify & Unlock Codes Now →
-      </a>
-      <button class="modal-close" onclick="closeLocker()">Cancel</button>
+    <!-- Top Status Bar -->
+    <div class="top-bar">
+        <div><span class="status-dot"></span> US Server Status: <strong>ONLINE</strong></div>
+        <div class="timer-box">Vault Resets In: <span id="countdown">04:59</span></div>
     </div>
-  </div>
 
-  <script>
-    // Dynamic live counter
-    const countEl = document.getElementById('online-count');
-    setInterval(() => {
-      const current = parseInt(countEl.textContent, 10);
-      const change = Math.floor(Math.random() * 7) - 3;
-      countEl.textContent = Math.max(350, current + change);
-    }, 3500);
+    <!-- Hero Header -->
+    <div class="hero">
+        <h1>ROBLOX SECRET VAULT 2027</h1>
+        <p>Select your exclusive UGC outfit bundle or mythical Blox Fruit code below. Complete a quick human verification to reveal your full working code!</p>
+    </div>
 
-    // Modal controls
-    const modal = document.getElementById('lockerModal');
-    const modalTitle = document.getElementById('modalOutfitName');
-
-    function openLocker(outfitName) {
-      modalTitle.textContent = 'Unlock: ' + outfitName;
-      modal.classList.add('active');
-    }
-
-    function closeLocker() {
-      modal.classList.remove('active');
-    }
-
-    modal.addEventListener('click', (e) => {
-      if (e.target === modal) closeLocker();
-    });
-  </script>
-</body>
-    </html>
+    <!-- Category Tabs -->
+    <div class="tabs">
